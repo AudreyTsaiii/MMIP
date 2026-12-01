@@ -1,0 +1,11 @@
+google-genai
+opencv-python
+numpy
+pillow
+requests
+pandas
+matplotlib
+gradio
+playwright
+sounddevice
+soundfile

@@ -1,0 +1,75 @@
+[
+ {
+  "turn": 1,
+  "user_audio": "audio/user_1.wav",
+  "stt": {
+   "engine": "gemini-3.1-flash-lite",
+   "audio": "audio/user_1.wav",
+   "text": "你好，請問現在台北時間幾點？",
+   "seconds": 1.56,
+   "audio_seconds": 3.14
+  },
+  "actions": [
+   "get_datetime"
+  ],
+  "answer": "現在是 2026 年 12 月 1 日星期二，下午 5 點 06 分。",
+  "tts": {
+   "engine": "gTTS (fallback)",
+   "text": "現在是 2026 年 12 月 1 日星期二，下午 5 點 06 分。",
+   "audio": "audio/reply_1.wav",
+   "audio_seconds": 8.88,
+   "seconds": 101.2,
+   "fallback_reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+  },
+  "seconds": 109.97
+ },
+ {
+  "turn": 2,
+  "user_audio": "audio/user_2.wav",
+  "stt": {
+   "engine": "gemini-3.1-flash-lite",
+   "audio": "audio/user_2.wav",
+   "text": "把把stitch資料夾裡的三張照片，view1, view2, view3，拼接成一張全景圖。",
+   "seconds": 1.25,
+   "audio_seconds": 6.88
+  },
+  "actions": [
+   "stitch_images",
+   "stitch_images"
+  ],
+  "answer": "拼接完成了！我已經成功將這三張照片合併為一張全景圖，檔案存放在 stitch/panorama.jpg。",
+  "tts": {
+   "engine": "gTTS (fallback)",
+   "text": "拼接完成了！我已經成功將這三張照片合併為一張全景圖，檔案存放在 stitch/panorama.jpg。",
+   "audio": "audio/reply_2.wav",
+   "audio_seconds": 13.75,
+   "seconds": 101.18,
+   "fallback_reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+  },
+  "seconds": 115.55
+ },
+ {
+  "turn": 3,
+  "user_audio": "audio/user_3.wav",
+  "stt": {
+   "engine": "gemini-3.1-flash-lite",
+   "audio": "audio/user_3.wav",
+   "text": "剛剛那張全景圖的平均亮度是多少？會不會太暗？",
+   "seconds": 1.32,
+   "audio_seconds": 3.71
+  },
+  "actions": [
+   "image_info"
+  ],
+  "answer": "這張全景圖的平均亮度是 102.3，暗部比例約佔一半，整體看起來稍微偏暗，不過影像品質還在正常範圍內。",
+  "tts": {
+   "engine": "gTTS (fallback)",
+   "text": "這張全景圖的平均亮度是 102.3，暗部比例約佔一半，整體看起來稍微偏暗，不過影像品質還在正常範圍內。",
+   "audio": "audio/reply_3.wav",
+   "audio_seconds": 16.63,
+   "seconds": 101.07,
+   "fallback_reason": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+  },
+  "seconds": 112.52
+ }
+]

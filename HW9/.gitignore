@@ -1,0 +1,9 @@
+# 機密（API key）
+.env
+
+# 快取與暫存（快取存的是 LLM 回應，可重新產生）
+.cache/
+__pycache__/
+*.pyc
+.gradio/
+.venv/

@@ -1,0 +1,42 @@
+[
+ {
+  "task": "A",
+  "ask": 1,
+  "model": "gemini-3.1-flash-lite",
+  "correct": true,
+  "steps": 4,
+  "actions": "calculator → calculator → unit_convert",
+  "seconds": 123.66,
+  "llm_calls": 4
+ },
+ {
+  "task": "A",
+  "ask": 2,
+  "model": "gemini-3.1-flash-lite",
+  "correct": true,
+  "steps": 4,
+  "actions": "calculator → calculator → unit_convert",
+  "seconds": 189.27,
+  "llm_calls": 4
+ },
+ {
+  "task": "B",
+  "ask": 1,
+  "model": "gemini-3.1-flash-lite",
+  "correct": true,
+  "steps": 4,
+  "actions": "search_notes → get_datetime → save_note",
+  "seconds": 25.11,
+  "llm_calls": 4
+ },
+ {
+  "task": "B",
+  "ask": 2,
+  "model": "gemini-3.1-flash-lite",
+  "correct": true,
+  "steps": 4,
+  "actions": "get_datetime → search_notes → save_note",
+  "seconds": 43.23,
+  "llm_calls": 4
+ }
+]

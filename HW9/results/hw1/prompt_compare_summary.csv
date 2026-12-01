@@ -1,0 +1,7 @@
+llm,technique,筆記正確率,正常結束率,平均步數,平均用到Function數,格式錯誤,平均秒數,平均輸入tokens,平均輸出tokens
+gemini-3.1-flash-lite,Zero-shot ReAct,1.0,1.0,6.0,5.0,0,81.74,7060.0,663.5
+gemini-3.1-flash-lite,Few-shot ReAct,1.0,1.0,6.0,5.0,0,34.74,8442.0,619.0
+gemini-3.1-flash-lite,Plan-and-Solve (CoT) ReAct,1.0,1.0,8.0,5.0,4,46.7,10635.0,886.5
+gemma-4-26b-a4b-it,Zero-shot ReAct,1.0,1.0,6.0,5.0,0,220.5,6856.5,743.5
+gemma-4-26b-a4b-it,Few-shot ReAct,1.0,0.0,10.0,5.0,7,883.88,16464.5,638.0
+gemma-4-26b-a4b-it,Plan-and-Solve (CoT) ReAct,1.0,1.0,6.0,5.0,0,248.52,8185.5,893.0

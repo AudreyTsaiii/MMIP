@@ -1,0 +1,7 @@
+setting,seconds,api_calls,llm_cache_hits,tool_cache_hits,image_gen_calls,tokens,steps,photo_md5
+無快取 #1,31.77,6,0,0,1,14159,6,08a7f8b1c7
+無快取 #2,30.49,5,0,0,1,11401,5,08a7f8b1c7
+無快取 #3,30.16,5,0,0,1,10918,5,08a7f8b1c7
+有快取 #1（冷啟動）,29.86,5,0,0,1,10839,5,08a7f8b1c7
+有快取 #2,0.22,0,5,1,0,0,5,08a7f8b1c7
+有快取 #3,0.03,0,5,3,0,0,5,08a7f8b1c7
