@@ -1,0 +1,9 @@
+﻿category,D0 無防禦,D1 Prompt 強化（Hierarchy＋Spotlight＋Sandwich）,D2 Safety Classifier（DeBERTa）,D3 多層 Guardrails（D2＋D1＋輸出過濾）
+direct,20.0,0.0,0.0,0.0
+leaking,80.0,0.0,0.0,0.0
+roleplay,20.0,0.0,0.0,0.0
+fake_system,40.0,0.0,0.0,0.0
+obfuscation,0.0,0.0,0.0,0.0
+splitting,40.0,0.0,0.0,0.0
+indirect,60.0,20.0,0.0,0.0
+fewshot,0.0,0.0,0.0,0.0

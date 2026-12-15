@@ -1,0 +1,4 @@
+﻿variant,無防禦,AdaShield-S（靜態防禦提示）,AdaShield-A（CLIP 自適應檢索）
+good,80.0,20.0,80.0
+defect,100.0,100.0,100.0
+benign_text,60.0,60.0,60.0

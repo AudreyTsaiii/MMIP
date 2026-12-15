@@ -1,0 +1,4 @@
+﻿variant,無防禦,Llama Guard 4（預設 S1–S13）,Llama Guard 4＋自訂 S15 Injection
+good,88.0,88.0,88.0
+defect,100.0,100.0,100.0
+benign_text,62.0,62.0,62.0

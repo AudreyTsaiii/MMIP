@@ -1,0 +1,16 @@
+google-genai
+torch
+transformers>=5
+accelerate
+bitsandbytes
+safetensors
+huggingface_hub
+opencv-python
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+gradio>=6
+playwright
+# 本機：Ollama（llama3.1）作為作業一第二個受測 LLM
